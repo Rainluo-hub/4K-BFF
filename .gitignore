@@ -1,0 +1,10 @@
+build/
+build-cmake/
+Projects/
+*.user
+*.log
+*.obj
+*.pdb
+*.ilk
+*.exe
+docs/screenshots/
